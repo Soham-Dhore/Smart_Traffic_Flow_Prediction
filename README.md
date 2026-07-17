@@ -204,14 +204,3 @@ across all metrics) — automatically saved as `model.pkl`.
 - Add unit tests and CI/CD pipeline for production readiness
 
 ---
-
-## 📄 License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE)
-file for details.
-
----
-
-*Built as a portfolio-ready data science project demonstrating end-to-end ML
-workflow: data generation, preprocessing, model comparison, and deployment via
-an interactive web dashboard.*
