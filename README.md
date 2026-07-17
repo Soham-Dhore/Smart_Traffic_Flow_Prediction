@@ -66,7 +66,6 @@ Smart_Traffic_Flow_Prediction/
 │── requirements.txt        # Python dependencies
 │── README.md                # Project documentation (this file)
 │── .gitignore
-│── LICENSE
 │── notebooks/
 │   └── EDA.ipynb            # Exploratory data analysis notebook
 │── images/                  # Chart screenshots used in this README
